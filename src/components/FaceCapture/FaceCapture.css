@@ -1,0 +1,141 @@
+.face-capture {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.face-capture-camera {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #000;
+}
+
+.face-capture-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.face-guide {
+  width: 180px;
+  height: 220px;
+  border: 2px solid rgba(233,69,96,0.7);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2000px rgba(0,0,0,0.35);
+  transition: border-color 0.3s;
+}
+
+.face-guide.done {
+  border-color: rgba(76,175,80,0.9);
+}
+
+.face-capture-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.face-capture-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.progress-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--card-border);
+  transition: background 0.3s;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.progress-dot.filled {
+  background: var(--success-light);
+  box-shadow: 0 0 8px rgba(76,175,80,0.5);
+}
+
+.progress-label {
+  margin-left: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.face-capture-hint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(15,52,96,0.3);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--highlight);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.hint-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--highlight);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.face-capture-msg {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.face-capture-msg.info { background: rgba(100,181,246,0.1); color: #64B5F6; }
+.face-capture-msg.success { background: rgba(76,175,80,0.1); color: #4CAF50; }
+.face-capture-msg.error { background: rgba(239,83,80,0.1); color: #EF5350; }
+
+.face-capture-btns {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.face-capture-btns .btn {
+  flex: 1;
+  justify-content: center;
+}
+
+.face-capture-done {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  background: rgba(46,125,50,0.15);
+  border: 1px solid rgba(76,175,80,0.3);
+  border-radius: var(--radius-sm);
+  color: #4CAF50;
+  font-weight: 600;
+  font-size: 14px;
+  width: 100%;
+  justify-content: center;
+}
+
+.done-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}
